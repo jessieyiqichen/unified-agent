@@ -1,0 +1,27 @@
+{
+  "client_id": {
+    "description": "WeLink 开放平台 Client ID",
+    "type": "string",
+    "required": true
+  },
+  "client_secret": {
+    "description": "WeLink 开放平台 Client Secret",
+    "type": "string",
+    "required": true
+  },
+  "callback_port": {
+    "description": "回调服务监听端口",
+    "type": "int",
+    "default": 6196
+  },
+  "token": {
+    "description": "WeLink 回调验证 Token（可选，用于签名校验）",
+    "type": "string",
+    "default": ""
+  },
+  "encoding_aes_key": {
+    "description": "WeLink 消息加密密钥（可选）",
+    "type": "string",
+    "default": ""
+  }
+}

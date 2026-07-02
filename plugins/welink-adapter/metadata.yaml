@@ -1,0 +1,5 @@
+name: welink-adapter
+description: 华为 WeLink 平台适配器，支持接收和发送消息
+author: unified-agent
+version: 0.1.0
+plugin_type: platform
